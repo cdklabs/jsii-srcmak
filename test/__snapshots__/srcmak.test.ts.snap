@@ -565,9 +565,9 @@ exports[`outputJsii can be used to look at the jsii file 1`] = `
     ],
   },
   "description": "1bc04b5291c26a46d918139138b992d2de976d6851d0893b0476b85bfbdfc6e6",
-  "fingerprint": "KnE+zedgTp85l1DLejf/dbR0eAKFJ+d5RVs73JcLsVg=",
+  "fingerprint": "OBlYB6zASIsH3CFMMBJHyIfQ1T3wPsNNd7yJ54BiKo8=",
   "homepage": "http://generated",
-  "jsiiVersion": "5.9.63 (build 6b3fd42)",
+  "jsiiVersion": "5.9.64 (build f03c8a2)",
   "license": "UNLICENSED",
   "metadata": {
     "jsii": {
