@@ -33,13 +33,13 @@ exports[`csharp + different entrypoint 1`] = `
     <EmbeddedResource Include="csharppackage-0.0.0.tgz" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Amazon.JSII.Runtime" Version="[1.143.0,2.0.0)" />
+    <PackageReference Include="Amazon.JSII.Runtime" Version="[1.145.0,2.0.0)" />
   </ItemGroup>
   <PropertyGroup>
     <!-- Silence [Obsolete] warnings -->
     <NoWarn>0612,0618</NoWarn>
     <!-- Treat warnings symptomatic of code generation bugs as errors -->
-    <WarningsAsErrors>0108,0109</WarningsAsErrors>
+    <WarningsAsErrors>$(WarningsAsErrors),0108,0109</WarningsAsErrors>
   </PropertyGroup>
 </Project>
 
@@ -565,9 +565,9 @@ exports[`outputJsii can be used to look at the jsii file 1`] = `
     ],
   },
   "description": "1bc04b5291c26a46d918139138b992d2de976d6851d0893b0476b85bfbdfc6e6",
-  "fingerprint": "hpaHfMmj6r7zFJ9o5qne6xQrrBXrgFf4Zh/jn9fwfQY=",
+  "fingerprint": "Tw1sL9gU7auak9pw8SXI9D1wB8wJUaoFJ7dbvs/L6GI=",
   "homepage": "http://generated",
-  "jsiiVersion": "5.9.65 (build bd08b10)",
+  "jsiiVersion": "5.9.67 (build 681c3c2)",
   "license": "UNLICENSED",
   "metadata": {
     "jsii": {
