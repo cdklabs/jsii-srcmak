@@ -61,7 +61,7 @@
     "fs-extra": "^9.1.0",
     "jsii": "~5.9.67",
     "jsii-pacmak": "^1.145.0",
-    "jsii-rosetta": "^5.9.81",
+    "jsii-rosetta": "^5.9.82",
     "ncp": "^2.0.0",
     "yargs": "^17.7.3"
   },
