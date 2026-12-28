@@ -691,10 +691,10 @@
     chalk "^4.1.2"
     semver "^7.8.6"
 
-"@jsii/check-node@1.500.0", "@jsii/check-node@^1.144.0", "@jsii/check-node@^1.500.0":
-  version "1.500.0"
-  resolved "https://registry.yarnpkg.com/@jsii/check-node/-/check-node-1.500.0.tgz#37822c51e05f32dfe987829db89c5a77ce168c86"
-  integrity sha512-eyNwOuiwZuiocTud8/z54bG5Abj51Tt5KJURW2Y9BJBjGc48+kxiNd+JaVK2A/9biuLNdoKW3j0quL+sm/ktqg==
+"@jsii/check-node@1.501.0", "@jsii/check-node@^1.144.0", "@jsii/check-node@^1.501.0":
+  version "1.501.0"
+  resolved "https://registry.yarnpkg.com/@jsii/check-node/-/check-node-1.501.0.tgz#51c960b873bb877ab95c14a338e61166ba2df2c2"
+  integrity sha512-VrOBrQ1dqKMEVbXa7hDd/jUlFlYZGtWCuVtKJ93HUY53gZz0NXoAdF/Gzwng5E0ZexqLZBwSzzAtWNwsKlFvPA==
   dependencies:
     chalk "^4.1.2"
     semver "^7.8.6"
@@ -704,10 +704,10 @@
   resolved "https://registry.yarnpkg.com/@jsii/spec/-/spec-1.144.0.tgz#53f4538a9f6186426d98527c00e09036961e57f8"
   integrity sha512-kNl95jMNMgj5zuOGTpmYuN7NRqpTihLZjoavlWjdkksp0mVCaqm1CdL2jIGVYJg8riyY4auekBMotNiZToUE6g==
 
-"@jsii/spec@1.500.0", "@jsii/spec@^1.144.0", "@jsii/spec@^1.500.0":
-  version "1.500.0"
-  resolved "https://registry.yarnpkg.com/@jsii/spec/-/spec-1.500.0.tgz#11d78cd39009077ed3b6f6e29b8f3b5ccb4a7b20"
-  integrity sha512-S1Gzplu4lPQiBIPo3xrye7F4HT6Bus47B4U3vJ5kQL98jcszkdUXQnRe+woV5AEBEe7EqqH56xow1+seIoy+wg==
+"@jsii/spec@1.501.0", "@jsii/spec@^1.144.0", "@jsii/spec@^1.501.0":
+  version "1.501.0"
+  resolved "https://registry.yarnpkg.com/@jsii/spec/-/spec-1.501.0.tgz#a36861cc98ff833820218f45653ef508e3263835"
+  integrity sha512-LfWgRlpwEwELhnuFj3OMTz4pgEdvtuxNgMTt0Vp5YlPgAq2X7B8DX1xJPFYi5Fr+I0myQO1zeKkGwtqnW+sYRA==
 
 "@nodable/entities@^3.1.0":
   version "3.1.0"
@@ -2207,10 +2207,15 @@ expect@^29.7.0:
     jest-message-util "^29.7.0"
     jest-util "^29.7.0"
 
-fast-deep-equal@^3.1.1, fast-deep-equal@^3.1.3:
+fast-deep-equal@^3.1.1:
   version "3.1.3"
   resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz#3a7d56b559d6cbc3eb512325244e619a65c6c525"
   integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
+
+fast-deep-equal@^3.1.3:
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz#f6c0eacb056bf6389a851a1a5cb8ea7a2e82f763"
+  integrity sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==
 
 fast-glob@^3.3.3:
   version "3.3.3"
@@ -3388,24 +3393,24 @@ jsii-pacmak@^1.145.0:
     yargs "^17.7.3"
 
 jsii-reflect@^1.144.0:
-  version "1.500.0"
-  resolved "https://registry.yarnpkg.com/jsii-reflect/-/jsii-reflect-1.500.0.tgz#7f71bece9ea9b18254c9618d659777a405d5a8f8"
-  integrity sha512-TXXOmfHwn8VPwObvLTOgmnGZgR6+SDAxZ8nmam08gCKq8CxDpmIb5kKbcfANuJWYOGalWHHSylJeWFyFO3zrsw==
+  version "1.501.0"
+  resolved "https://registry.yarnpkg.com/jsii-reflect/-/jsii-reflect-1.501.0.tgz#3d4029dffaa0918348f6d51189be88cf05c0e4d4"
+  integrity sha512-l0ZW/PRKqiLfIvGvkIUj2MCF3Z2yBH8iTN8KihuZ3yY5JD3dyrWyPzNdt9n85tigavJLibFHZjLw7WVb/kTbIw==
   dependencies:
-    "@jsii/check-node" "1.500.0"
-    "@jsii/spec" "1.500.0"
+    "@jsii/check-node" "1.501.0"
+    "@jsii/spec" "1.501.0"
     chalk "^4"
     fs-extra "^10.1.0"
-    oo-ascii-tree "^1.500.0"
+    oo-ascii-tree "^1.501.0"
     yargs "^17.7.3"
 
-jsii-rosetta@^5.9.81:
-  version "5.9.81"
-  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.81.tgz#3b186ba98d54d25c62203e00f6775a9747e039a2"
-  integrity sha512-z9Ajb3XnVbo89jPTG19jEXXUsO4Il9mGat9TZFd8lCJ4mb76GsgW34wzO5/97/Yz5E5MsxvNlJwTDMrU7uWJ9Q==
+jsii-rosetta@^5.9.82:
+  version "5.9.82"
+  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.82.tgz#8e6c1c059bf9b7aa403463bea873b9a342afa567"
+  integrity sha512-ofVUARBQ75paND7lgJIa5Gov3iRm3y/UOA8QNClQCYoRYly5S9X/EgPwmnh0bI1Q12FwxrULo95yGNnXlA2mag==
   dependencies:
-    "@jsii/check-node" "^1.500.0"
-    "@jsii/spec" "^1.500.0"
+    "@jsii/check-node" "^1.501.0"
+    "@jsii/spec" "^1.501.0"
     "@xmldom/xmldom" "^0.9.12"
     chalk "^4"
     commonmark "^0.31.2"
@@ -3413,7 +3418,7 @@ jsii-rosetta@^5.9.81:
     jsii "~5.9.1"
     semver "^7.8.6"
     semver-intersect "^1.5.0"
-    stream-json "^3.9.0"
+    stream-json "^3.9.1"
     typescript "~5.9"
     workerpool "^6.5.1"
     yargs "^17.7.3"
@@ -3790,10 +3795,10 @@ onetime@^5.1.2:
   dependencies:
     mimic-fn "^2.1.0"
 
-oo-ascii-tree@^1.500.0:
-  version "1.500.0"
-  resolved "https://registry.yarnpkg.com/oo-ascii-tree/-/oo-ascii-tree-1.500.0.tgz#bdae822ce5c20ad153a003195fcd1d5a527584ce"
-  integrity sha512-Ir9pSXy2vTSMHziQy7vfbbZxKWQSR1Nd6/0MISKuGO61g+dGpDsQaVi7h0fOdGn65cxkB6mCtizcluKYdyyUqQ==
+oo-ascii-tree@^1.501.0:
+  version "1.501.0"
+  resolved "https://registry.yarnpkg.com/oo-ascii-tree/-/oo-ascii-tree-1.501.0.tgz#624132aaeb4750ae6795f26cbfa1abe88521e31a"
+  integrity sha512-AyDMexb9UZB3bu9K+iodfpZhkN6WsieDIVQQE9v30Ek6vJhzUPa7cVL3ZSbq2vg4DSTxcHz3wPTZlrowyZGxKQ==
 
 optionator@^0.9.3:
   version "0.9.4"
@@ -4329,17 +4334,17 @@ stop-iteration-iterator@^1.1.0:
     es-errors "^1.3.0"
     internal-slot "^1.1.0"
 
-stream-chain@^4.4.2:
-  version "4.4.2"
-  resolved "https://registry.yarnpkg.com/stream-chain/-/stream-chain-4.4.2.tgz#9d810a2162cc133735d452c51b26addd6345bd6e"
-  integrity sha512-6WQtf7XW70N8/IXV4DfpTswi0VHTahsB0nO5UlLGp5HarJN+Q7VHT5HvBMlH9x0x77e+kJFnQkhkCdvFkwv2Vw==
+stream-chain@^4.4.3:
+  version "4.4.3"
+  resolved "https://registry.yarnpkg.com/stream-chain/-/stream-chain-4.4.3.tgz#15320800e86590303d10539979213b664fe1adfd"
+  integrity sha512-bVeANBrBws1IZ+sTJssaQFaUaXjxVAj36gK8rS9eqxR2ibf4+BXcbQ/MuRIjSOXyZlcJXRUharTpNKoF9/JmZA==
 
-stream-json@^3.9.0:
-  version "3.9.0"
-  resolved "https://registry.yarnpkg.com/stream-json/-/stream-json-3.9.0.tgz#7998952b974602370770ec02d5259d5fe09aaebf"
-  integrity sha512-kL2w6owYCdzCRApK9/9HI7Vgrd+0iWE5tTGc8P/AS2AdPoHcFTQwUek66sbMpfaX73lgHvDN+u1AoRC/dzB1Hw==
+stream-json@^3.9.1:
+  version "3.9.1"
+  resolved "https://registry.yarnpkg.com/stream-json/-/stream-json-3.9.1.tgz#ff267ee6de7f88717cc42c4c82b1ff0a6b17295c"
+  integrity sha512-YT/jWkAYMizFWp3Sj+Qv4PZwIj7LomqD0TemdmsvI4C+U6a4sLeLPs9BKCYVHml30AtSb09yd09E3wGA9937Gg==
   dependencies:
-    stream-chain "^4.4.2"
+    stream-chain "^4.4.3"
 
 streamroller@^3.1.5:
   version "3.1.5"
